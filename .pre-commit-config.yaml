@@ -18,6 +18,12 @@ repos:
       - id: trailing-whitespace
   - repo: local
     hooks:
+      - id: mise-lock
+        name: Check mise lock
+        language: system
+        entry: mise lock --check --platform linux-x64,linux-arm64,macos-arm64,macos-x64
+        pass_filenames: false
+        files: ^mise\.(toml|lock)$
       - id: strip-image-metadata
         name: Strip image metadata
         language: system
