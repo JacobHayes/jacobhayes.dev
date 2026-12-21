@@ -1,19 +1,19 @@
 {
   "dependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@astrojs/mdx": "^8.0.1",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.3",
-    "playwright": "^1.63.0",
-    "sharp": "^0.35.4",
-    "tailwindcss": "^4.3.3",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.1",
+    "playwright": "^1.66.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "prettier-plugin-astro": "^1.0.0",
-    "wrangler": "^4.133.0"
+    "prettier-plugin-astro": "^1.1.2",
+    "wrangler": "^4.173.1"
   },
   "name": "jacobhayes-dev",
   "type": "module",
